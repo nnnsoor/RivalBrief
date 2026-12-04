@@ -1,0 +1,20 @@
+[
+  {
+    "id": "001",
+    "name": "Ana Silva",
+    "email": "ana@example.com",
+    "city": "Lisbon"
+  },
+  {
+    "id": "002",
+    "name": "Olena Kovalenko",
+    "email": null,
+    "city": "Kyiv"
+  },
+  {
+    "id": "003",
+    "name": "Léa Martin",
+    "email": "lea@example.com",
+    "city": "Lyon, France"
+  }
+]

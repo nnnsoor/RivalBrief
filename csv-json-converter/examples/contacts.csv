@@ -1,0 +1,6 @@
+id,name,email,city
+001,Ana Silva,ana@example.com,Lisbon
+001,Ana Silva,ana@example.com,Lisbon
+002,Olena Kovalenko,,Kyiv
+002,Olena Kovalenko,"   ",Kyiv
+003,Léa Martin,lea@example.com,"Lyon, France"

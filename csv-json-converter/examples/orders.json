@@ -1,0 +1,6 @@
+[
+  {"order_id": "A-100", "quantity": 2, "paid": true, "note": null},
+  {"paid": true, "quantity": 2, "order_id": "A-100"},
+  {"order_id": "A-101", "quantity": 0, "paid": false, "note": "Pickup, front desk"},
+  {"order_id": "A-102", "paid": true, "note": "  ", "coupon": "WELCOME"}
+]

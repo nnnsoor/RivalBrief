@@ -1,0 +1,4 @@
+order_id,quantity,paid,note,coupon
+A-100,2,true,,
+A-101,0,false,"Pickup, front desk",
+A-102,,true,,WELCOME
